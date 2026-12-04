@@ -1,0 +1,13 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Local-only / secret files (never commit credentials or machine-local overrides)
+.env
+.env.*
+*.local.md
+*.local.json
+secrets/
